@@ -16,7 +16,7 @@ Download the file here [here](https://github.com/kamransethi/Display-Brightness/
 4. Add the executable to automatic startup (optional)
 5. The executable runs on the .NET 4.0 Framework which should already be installed on most Windows 10 based computers.
 
-tags: Change Monitor Brightness / Change Display Brightness
+tags: Change Monitor Brightness / Change Display Brightness in Windows 7 / Windows 10
 
 
 
